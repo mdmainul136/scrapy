@@ -1,0 +1,872 @@
+2026-05-20 01:41:36 [scrapy.utils.log] INFO: Scrapy 2.15.2 started (bot: scraper)
+2026-05-20 01:41:36 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.0',
+ 'libxml2': '2.11.9',
+ 'cssselect': '1.4.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 '
+           '64 bit (AMD64)]',
+ 'pyOpenSSL': '26.2.0 (OpenSSL 4.0.0 14 Apr 2026)',
+ 'cryptography': '48.0.0',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-05-20 01:41:36 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-05-20 01:41:36 [scrapy.extensions.telnet] INFO: Telnet Password: e263636841f366cd
+2026-05-20 01:41:36 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-05-20 01:41:36 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'scraper',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 16,
+ 'DOWNLOAD_DELAY': 0.1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'output\\spider_run_final.txt',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'scraper.spiders',
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 403, 429, 408],
+ 'SPIDER_MODULES': ['scraper.spiders']}
+2026-05-20 01:41:36 [scrapy-playwright] INFO: Started loop on separate thread: <ProactorEventLoop running=True closed=False debug=False>
+2026-05-20 01:41:36 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-05-20 01:41:36 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-05-20 01:41:36 [scrapy.middleware] INFO: Enabled item pipelines:
+['scraper.pipelines.GroupedExportPipeline']
+2026-05-20 01:41:36 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:43: ScrapyDeprecationWarning: GroupedExportPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.open_spider)
+
+2026-05-20 01:41:36 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:46: ScrapyDeprecationWarning: GroupedExportPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.close_spider)
+
+2026-05-20 01:41:36 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:49: ScrapyDeprecationWarning: GroupedExportPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.process_item)
+
+2026-05-20 01:41:36 [scrapy.core.engine] INFO: Spider opened
+2026-05-20 01:41:36 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py:454: ScrapyDeprecationWarning: scraper.spiders.amazon_spider.AmazonSpider defines the deprecated start_requests() method. start_requests() has been deprecated in favor of a new method, start(), to support asynchronous code execution. start_requests() will stop being called in a future version of Scrapy. If you use Scrapy 2.13 or higher only, replace start_requests() with start(); note that start() is a coroutine (async def). If you need to maintain compatibility with lower Scrapy versions, when overriding start_requests() in a spider class, override start() as well; you can use super() to reuse the inherited start() implementation without copy-pasting. See the release notes of Scrapy 2.13 for details: https://docs.scrapy.org/en/2.13/news.html
+  self._check_deprecated_start_requests_use()
+
+2026-05-20 01:41:36 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:41:36 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6024
+2026-05-20 01:41:36 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:41:36 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:41:37 [scrapy-playwright] INFO: Launching browser chromium
+2026-05-20 01:41:37 [scrapy-playwright] INFO: Browser chromium launched
+2026-05-20 01:41:44 [amazon] INFO: [Playwright] Attempting to set delivery location to 'United States Minor Outlying Islands'...
+2026-05-20 01:42:02 [amazon] INFO: [Playwright] Country select JS result: set:UM
+2026-05-20 01:42:12 [amazon] INFO: [Playwright] Location button JS click result: clicked:GLUXConfirmClose
+2026-05-20 01:42:27 [amazon] INFO: [Playwright] Delivery Location updated to: United States Min...
+2026-05-20 01:42:36 [amazon] INFO: [Playwright] PAGE DIAG: dpUrlLis=0 twisterEl=False hasDimMap=True colorLis=0 sizeLis=0
+2026-05-20 01:42:36 [scrapy.extensions.logstats] INFO: Crawled 1 pages (at 1 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:42:37 [amazon] INFO: [Playwright] VARIANTS FOUND: 10
+2026-05-20 01:42:42 [scrapy.core.scraper] ERROR: Spider error processing <GET https://www.amazon.com/dp/B07BF299N3?th=1> (referer: None)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\defer.py", line 376, in aiter_errback
+    yield await it.__anext__()
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\python.py", line 337, in __anext__
+    return await self.data.__anext__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\python.py", line 318, in _async_chain
+    async for o in as_async_generator(it):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\asyncgen.py", line 18, in as_async_generator
+    async for r in it:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\python.py", line 337, in __anext__
+    return await self.data.__anext__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\python.py", line 318, in _async_chain
+    async for o in as_async_generator(it):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\asyncgen.py", line 18, in as_async_generator
+    async for r in it:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\base.py", line 71, in process_spider_output_async
+    async for o in result:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\base.py", line 71, in process_spider_output_async
+    async for o in result:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\base.py", line 71, in process_spider_output_async
+    async for o in result:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\depth.py", line 71, in process_spider_output_async
+    async for o in super().process_spider_output_async(response, result):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\base.py", line 71, in process_spider_output_async
+    async for o in result:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\scraper\scraper\spiders\amazon_spider.py", line 353, in parse_product_page
+    base = self._base_fields(response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\scraper\scraper\spiders\amazon_spider.py", line 890, in _base_fields
+    clean_img = re.sub(r"\._[A-Z0-9_,]+_\.", ".", img).strip()
+                ^^
+NameError: name 're' is not defined. Did you forget to import 're'
+2026-05-20 01:42:42 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-05-20 01:42:42 [amazon] WARNING: No items scraped to export.
+2026-05-20 01:42:42 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 237,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 2131054,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 65.630105,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 5, 19, 19, 42, 42, 277741, tzinfo=datetime.timezone.utc),
+ 'items_per_minute': 0.0,
+ 'log_count/ERROR': 1,
+ 'log_count/INFO': 14,
+ 'log_count/WARNING': 1,
+ 'playwright/browser_count': 1,
+ 'playwright/context_count': 1,
+ 'playwright/context_count/max_concurrent': 1,
+ 'playwright/context_count/persistent/False': 1,
+ 'playwright/context_count/remote/False': 1,
+ 'playwright/page_count': 1,
+ 'playwright/page_count/max_concurrent': 1,
+ 'playwright/request_count': 597,
+ 'playwright/request_count/method/GET': 558,
+ 'playwright/request_count/method/HEAD': 2,
+ 'playwright/request_count/method/POST': 37,
+ 'playwright/request_count/navigation': 7,
+ 'playwright/request_count/resource_type/document': 7,
+ 'playwright/request_count/resource_type/fetch': 7,
+ 'playwright/request_count/resource_type/font': 23,
+ 'playwright/request_count/resource_type/image': 264,
+ 'playwright/request_count/resource_type/ping': 26,
+ 'playwright/request_count/resource_type/script': 175,
+ 'playwright/request_count/resource_type/stylesheet': 70,
+ 'playwright/request_count/resource_type/xhr': 25,
+ 'playwright/response_count': 588,
+ 'playwright/response_count/method/GET': 552,
+ 'playwright/response_count/method/HEAD': 2,
+ 'playwright/response_count/method/POST': 34,
+ 'playwright/response_count/resource_type/document': 7,
+ 'playwright/response_count/resource_type/fetch': 7,
+ 'playwright/response_count/resource_type/font': 23,
+ 'playwright/response_count/resource_type/image': 258,
+ 'playwright/response_count/resource_type/ping': 23,
+ 'playwright/response_count/resource_type/script': 175,
+ 'playwright/response_count/resource_type/stylesheet': 70,
+ 'playwright/response_count/resource_type/xhr': 25,
+ 'response_received_count': 1,
+ 'responses_per_minute': 0.9230769230769231,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'spider_exceptions/NameError': 1,
+ 'spider_exceptions/count': 1,
+ 'start_time': datetime.datetime(2026, 5, 19, 19, 41, 36, 647636, tzinfo=datetime.timezone.utc)}
+2026-05-20 01:42:42 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-05-20 01:42:42 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:42:42 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:42:42 [scrapy-playwright] INFO: Closing browser
+2026-05-20 01:44:38 [scrapy.utils.log] INFO: Scrapy 2.15.2 started (bot: scraper)
+2026-05-20 01:44:39 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.0',
+ 'libxml2': '2.11.9',
+ 'cssselect': '1.4.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 '
+           '64 bit (AMD64)]',
+ 'pyOpenSSL': '26.2.0 (OpenSSL 4.0.0 14 Apr 2026)',
+ 'cryptography': '48.0.0',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-05-20 01:44:39 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-05-20 01:44:39 [scrapy.extensions.telnet] INFO: Telnet Password: 63b3d5adb9526ef9
+2026-05-20 01:44:39 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-05-20 01:44:39 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'scraper',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 16,
+ 'DOWNLOAD_DELAY': 0.1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'output\\spider_run_final.txt',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'scraper.spiders',
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 403, 429, 408],
+ 'SPIDER_MODULES': ['scraper.spiders']}
+2026-05-20 01:44:39 [scrapy-playwright] INFO: Started loop on separate thread: <ProactorEventLoop running=True closed=False debug=False>
+2026-05-20 01:44:39 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-05-20 01:44:39 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-05-20 01:44:39 [scrapy.middleware] INFO: Enabled item pipelines:
+['scraper.pipelines.GroupedExportPipeline']
+2026-05-20 01:44:39 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:43: ScrapyDeprecationWarning: GroupedExportPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.open_spider)
+
+2026-05-20 01:44:39 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:46: ScrapyDeprecationWarning: GroupedExportPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.close_spider)
+
+2026-05-20 01:44:39 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:49: ScrapyDeprecationWarning: GroupedExportPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.process_item)
+
+2026-05-20 01:44:39 [scrapy.core.engine] INFO: Spider opened
+2026-05-20 01:44:39 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py:454: ScrapyDeprecationWarning: scraper.spiders.amazon_spider.AmazonSpider defines the deprecated start_requests() method. start_requests() has been deprecated in favor of a new method, start(), to support asynchronous code execution. start_requests() will stop being called in a future version of Scrapy. If you use Scrapy 2.13 or higher only, replace start_requests() with start(); note that start() is a coroutine (async def). If you need to maintain compatibility with lower Scrapy versions, when overriding start_requests() in a spider class, override start() as well; you can use super() to reuse the inherited start() implementation without copy-pasting. See the release notes of Scrapy 2.13 for details: https://docs.scrapy.org/en/2.13/news.html
+  self._check_deprecated_start_requests_use()
+
+2026-05-20 01:44:39 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:44:39 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-05-20 01:44:39 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:44:39 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:44:39 [scrapy-playwright] INFO: Launching browser chromium
+2026-05-20 01:44:40 [scrapy-playwright] INFO: Browser chromium launched
+2026-05-20 01:44:46 [amazon] INFO: [Playwright] Attempting to set delivery location to 'United States Minor Outlying Islands'...
+2026-05-20 01:45:04 [amazon] INFO: [Playwright] Country select JS result: set:UM
+2026-05-20 01:45:14 [amazon] INFO: [Playwright] Location button JS click result: clicked:GLUXConfirmClose
+2026-05-20 01:45:29 [amazon] INFO: [Playwright] Delivery Location updated to: United States Min...
+2026-05-20 01:45:39 [amazon] INFO: [Playwright] PAGE DIAG: dpUrlLis=0 twisterEl=False hasDimMap=True colorLis=0 sizeLis=0
+2026-05-20 01:45:39 [scrapy.extensions.logstats] INFO: Crawled 1 pages (at 1 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:45:39 [amazon] INFO: [Playwright] VARIANTS FOUND: 10
+2026-05-20 01:45:50 [scrapy.core.scraper] ERROR: Spider error processing <GET https://www.amazon.com/dp/B07BF299N3?th=1> (referer: None)
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\defer.py", line 376, in aiter_errback
+    yield await it.__anext__()
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\python.py", line 337, in __anext__
+    return await self.data.__anext__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\python.py", line 318, in _async_chain
+    async for o in as_async_generator(it):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\asyncgen.py", line 18, in as_async_generator
+    async for r in it:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\python.py", line 337, in __anext__
+    return await self.data.__anext__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\python.py", line 318, in _async_chain
+    async for o in as_async_generator(it):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\asyncgen.py", line 18, in as_async_generator
+    async for r in it:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\base.py", line 71, in process_spider_output_async
+    async for o in result:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\base.py", line 71, in process_spider_output_async
+    async for o in result:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\base.py", line 71, in process_spider_output_async
+    async for o in result:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\depth.py", line 71, in process_spider_output_async
+    async for o in super().process_spider_output_async(response, result):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\utils\decorators.py", line 129, in asyncgen_inner
+    async for item in func(*args, **kwargs):
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\spidermiddlewares\base.py", line 71, in process_spider_output_async
+    async for o in result:
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 202, in process_async
+    self._process_spider_exception(
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 259, in _process_spider_exception
+    raise exception
+  File "C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py", line 197, in process_async
+    async for r in iterable:
+  File "C:\Users\User\Desktop\project file\scrapy\scraper\scraper\spiders\amazon_spider.py", line 353, in parse_product_page
+    base = self._base_fields(response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\scraper\scraper\spiders\amazon_spider.py", line 1036, in _base_fields
+    parent_asin=self._asin(response.url), brand=brand, image_url=image_url,
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\project file\scrapy\scraper\scraper\spiders\amazon_spider.py", line 1043, in _asin
+    m = re.search(r"/dp/([A-Z0-9]{10})", url)
+        ^^
+NameError: name 're' is not defined. Did you forget to import 're'
+2026-05-20 01:45:50 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-05-20 01:45:50 [amazon] WARNING: No items scraped to export.
+2026-05-20 01:45:50 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 237,
+ 'downloader/request_count': 1,
+ 'downloader/request_method_count/GET': 1,
+ 'downloader/response_bytes': 2140124,
+ 'downloader/response_count': 1,
+ 'downloader/response_status_count/200': 1,
+ 'elapsed_time_seconds': 70.677656,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 5, 19, 19, 45, 50, 162794, tzinfo=datetime.timezone.utc),
+ 'items_per_minute': 0.0,
+ 'log_count/ERROR': 1,
+ 'log_count/INFO': 14,
+ 'log_count/WARNING': 1,
+ 'playwright/browser_count': 1,
+ 'playwright/context_count': 1,
+ 'playwright/context_count/max_concurrent': 1,
+ 'playwright/context_count/persistent/False': 1,
+ 'playwright/context_count/remote/False': 1,
+ 'playwright/page_count': 1,
+ 'playwright/page_count/max_concurrent': 1,
+ 'playwright/request_count': 610,
+ 'playwright/request_count/method/GET': 572,
+ 'playwright/request_count/method/HEAD': 2,
+ 'playwright/request_count/method/POST': 36,
+ 'playwright/request_count/navigation': 7,
+ 'playwright/request_count/resource_type/document': 7,
+ 'playwright/request_count/resource_type/fetch': 7,
+ 'playwright/request_count/resource_type/font': 23,
+ 'playwright/request_count/resource_type/image': 278,
+ 'playwright/request_count/resource_type/ping': 25,
+ 'playwright/request_count/resource_type/script': 175,
+ 'playwright/request_count/resource_type/stylesheet': 70,
+ 'playwright/request_count/resource_type/xhr': 25,
+ 'playwright/response_count': 601,
+ 'playwright/response_count/method/GET': 566,
+ 'playwright/response_count/method/HEAD': 2,
+ 'playwright/response_count/method/POST': 33,
+ 'playwright/response_count/resource_type/document': 7,
+ 'playwright/response_count/resource_type/fetch': 7,
+ 'playwright/response_count/resource_type/font': 23,
+ 'playwright/response_count/resource_type/image': 272,
+ 'playwright/response_count/resource_type/ping': 22,
+ 'playwright/response_count/resource_type/script': 175,
+ 'playwright/response_count/resource_type/stylesheet': 70,
+ 'playwright/response_count/resource_type/xhr': 25,
+ 'response_received_count': 1,
+ 'responses_per_minute': 0.8571428571428571,
+ 'scheduler/dequeued': 1,
+ 'scheduler/dequeued/memory': 1,
+ 'scheduler/enqueued': 1,
+ 'scheduler/enqueued/memory': 1,
+ 'spider_exceptions/NameError': 1,
+ 'spider_exceptions/count': 1,
+ 'start_time': datetime.datetime(2026, 5, 19, 19, 44, 39, 485138, tzinfo=datetime.timezone.utc)}
+2026-05-20 01:45:50 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-05-20 01:45:50 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:45:50 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:45:50 [scrapy-playwright] INFO: Closing browser
+2026-05-20 01:47:14 [scrapy.utils.log] INFO: Scrapy 2.15.2 started (bot: scraper)
+2026-05-20 01:47:15 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.0',
+ 'libxml2': '2.11.9',
+ 'cssselect': '1.4.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 '
+           '64 bit (AMD64)]',
+ 'pyOpenSSL': '26.2.0 (OpenSSL 4.0.0 14 Apr 2026)',
+ 'cryptography': '48.0.0',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-05-20 01:47:15 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-05-20 01:47:15 [scrapy.extensions.telnet] INFO: Telnet Password: 074f68528dedc6d5
+2026-05-20 01:47:15 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-05-20 01:47:15 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'scraper',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 16,
+ 'DOWNLOAD_DELAY': 0.1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'output\\spider_run_final.txt',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'scraper.spiders',
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 403, 429, 408],
+ 'SPIDER_MODULES': ['scraper.spiders']}
+2026-05-20 01:47:15 [scrapy-playwright] INFO: Started loop on separate thread: <ProactorEventLoop running=True closed=False debug=False>
+2026-05-20 01:47:15 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-05-20 01:47:15 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-05-20 01:47:15 [scrapy.middleware] INFO: Enabled item pipelines:
+['scraper.pipelines.GroupedExportPipeline']
+2026-05-20 01:47:15 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:43: ScrapyDeprecationWarning: GroupedExportPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.open_spider)
+
+2026-05-20 01:47:15 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:46: ScrapyDeprecationWarning: GroupedExportPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.close_spider)
+
+2026-05-20 01:47:15 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:49: ScrapyDeprecationWarning: GroupedExportPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.process_item)
+
+2026-05-20 01:47:15 [scrapy.core.engine] INFO: Spider opened
+2026-05-20 01:47:15 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py:454: ScrapyDeprecationWarning: scraper.spiders.amazon_spider.AmazonSpider defines the deprecated start_requests() method. start_requests() has been deprecated in favor of a new method, start(), to support asynchronous code execution. start_requests() will stop being called in a future version of Scrapy. If you use Scrapy 2.13 or higher only, replace start_requests() with start(); note that start() is a coroutine (async def). If you need to maintain compatibility with lower Scrapy versions, when overriding start_requests() in a spider class, override start() as well; you can use super() to reuse the inherited start() implementation without copy-pasting. See the release notes of Scrapy 2.13 for details: https://docs.scrapy.org/en/2.13/news.html
+  self._check_deprecated_start_requests_use()
+
+2026-05-20 01:47:15 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:47:15 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-05-20 01:47:15 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:47:15 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:47:15 [scrapy-playwright] INFO: Launching browser chromium
+2026-05-20 01:47:16 [scrapy-playwright] INFO: Browser chromium launched
+2026-05-20 01:47:23 [amazon] INFO: [Playwright] Attempting to set delivery location to 'United States Minor Outlying Islands'...
+2026-05-20 01:47:40 [amazon] INFO: [Playwright] Country select JS result: set:UM
+2026-05-20 01:47:50 [amazon] INFO: [Playwright] Location button JS click result: clicked:GLUXConfirmClose
+2026-05-20 01:48:05 [amazon] INFO: [Playwright] Delivery Location updated to: United States Min...
+2026-05-20 01:48:15 [amazon] INFO: [Playwright] PAGE DIAG: dpUrlLis=0 twisterEl=False hasDimMap=True colorLis=0 sizeLis=0
+2026-05-20 01:48:15 [scrapy.extensions.logstats] INFO: Crawled 1 pages (at 1 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:48:15 [amazon] INFO: [Playwright] VARIANTS FOUND: 10
+2026-05-20 01:48:26 [amazon] INFO: 10 variation paoa geche
+2026-05-20 01:48:26 [amazon] INFO: Standard variation crawl activated: scheduling all variants individually.
+2026-05-20 01:48:34 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-05-20 01:48:34 [amazon] INFO: [GroupedExportPipeline] Raw crawled prices per size: {'80 Count (Pack Of 1)': ['$44.28', '$38.43', '$38.43', '$34.97', '$44.28', '$38.43', '$38.43', '$38.43', '$38.43'], '60 Count (Pack Of 1)': ['$26.79']}
+2026-05-20 01:48:34 [amazon] INFO: [GroupedExportPipeline] Computed mode price for size '80 Count (Pack Of 1)': $38.43 (from samples: ['$44.28', '$38.43', '$38.43', '$34.97', '$44.28', '$38.43', '$38.43', '$38.43', '$38.43'])
+2026-05-20 01:48:34 [amazon] INFO: [GroupedExportPipeline] Computed mode price for size '60 Count (Pack Of 1)': $26.79 (from samples: ['$26.79'])
+2026-05-20 01:48:34 [amazon] INFO: Successfully saved grouped JSON to output\products.json
+2026-05-20 01:48:34 [amazon] INFO: Successfully saved grouped CSV to output\products.csv
+2026-05-20 01:48:34 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 30097,
+ 'downloader/request_count': 11,
+ 'downloader/request_method_count/GET': 11,
+ 'downloader/response_bytes': 27248184,
+ 'downloader/response_count': 11,
+ 'downloader/response_status_count/200': 11,
+ 'elapsed_time_seconds': 79.217358,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 5, 19, 19, 48, 34, 732195, tzinfo=datetime.timezone.utc),
+ 'item_scraped_count': 10,
+ 'items_per_minute': 7.59493670886076,
+ 'log_count/INFO': 21,
+ 'playwright/browser_count': 1,
+ 'playwright/context_count': 1,
+ 'playwright/context_count/max_concurrent': 1,
+ 'playwright/context_count/persistent/False': 1,
+ 'playwright/context_count/remote/False': 1,
+ 'playwright/page_count': 1,
+ 'playwright/page_count/max_concurrent': 1,
+ 'playwright/request_count': 593,
+ 'playwright/request_count/method/GET': 555,
+ 'playwright/request_count/method/HEAD': 2,
+ 'playwright/request_count/method/POST': 36,
+ 'playwright/request_count/navigation': 7,
+ 'playwright/request_count/resource_type/document': 7,
+ 'playwright/request_count/resource_type/fetch': 7,
+ 'playwright/request_count/resource_type/font': 23,
+ 'playwright/request_count/resource_type/image': 261,
+ 'playwright/request_count/resource_type/ping': 25,
+ 'playwright/request_count/resource_type/script': 175,
+ 'playwright/request_count/resource_type/stylesheet': 70,
+ 'playwright/request_count/resource_type/xhr': 25,
+ 'playwright/response_count': 585,
+ 'playwright/response_count/method/GET': 549,
+ 'playwright/response_count/method/HEAD': 2,
+ 'playwright/response_count/method/POST': 34,
+ 'playwright/response_count/resource_type/document': 7,
+ 'playwright/response_count/resource_type/fetch': 7,
+ 'playwright/response_count/resource_type/font': 23,
+ 'playwright/response_count/resource_type/image': 255,
+ 'playwright/response_count/resource_type/ping': 23,
+ 'playwright/response_count/resource_type/script': 175,
+ 'playwright/response_count/resource_type/stylesheet': 70,
+ 'playwright/response_count/resource_type/xhr': 25,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 8.354430379746836,
+ 'scheduler/dequeued': 11,
+ 'scheduler/dequeued/memory': 11,
+ 'scheduler/enqueued': 11,
+ 'scheduler/enqueued/memory': 11,
+ 'start_time': datetime.datetime(2026, 5, 19, 19, 47, 15, 514837, tzinfo=datetime.timezone.utc)}
+2026-05-20 01:48:34 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-05-20 01:48:34 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:48:34 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:48:34 [scrapy-playwright] INFO: Closing browser
+2026-05-20 01:53:11 [scrapy.utils.log] INFO: Scrapy 2.15.2 started (bot: scraper)
+2026-05-20 01:53:11 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.0',
+ 'libxml2': '2.11.9',
+ 'cssselect': '1.4.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 '
+           '64 bit (AMD64)]',
+ 'pyOpenSSL': '26.2.0 (OpenSSL 4.0.0 14 Apr 2026)',
+ 'cryptography': '48.0.0',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-05-20 01:53:11 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-05-20 01:53:11 [scrapy.extensions.telnet] INFO: Telnet Password: 7f561b9f24edb74a
+2026-05-20 01:53:11 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-05-20 01:53:11 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'scraper',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 16,
+ 'DOWNLOAD_DELAY': 0.1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'output\\spider_run_final.txt',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'scraper.spiders',
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 403, 429, 408],
+ 'SPIDER_MODULES': ['scraper.spiders']}
+2026-05-20 01:53:11 [scrapy-playwright] INFO: Started loop on separate thread: <ProactorEventLoop running=True closed=False debug=False>
+2026-05-20 01:53:11 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-05-20 01:53:11 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-05-20 01:53:11 [scrapy.middleware] INFO: Enabled item pipelines:
+['scraper.pipelines.GroupedExportPipeline']
+2026-05-20 01:53:11 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:43: ScrapyDeprecationWarning: GroupedExportPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.open_spider)
+
+2026-05-20 01:53:11 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:46: ScrapyDeprecationWarning: GroupedExportPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.close_spider)
+
+2026-05-20 01:53:11 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:49: ScrapyDeprecationWarning: GroupedExportPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.process_item)
+
+2026-05-20 01:53:11 [scrapy.core.engine] INFO: Spider opened
+2026-05-20 01:53:11 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py:454: ScrapyDeprecationWarning: scraper.spiders.amazon_spider.AmazonSpider defines the deprecated start_requests() method. start_requests() has been deprecated in favor of a new method, start(), to support asynchronous code execution. start_requests() will stop being called in a future version of Scrapy. If you use Scrapy 2.13 or higher only, replace start_requests() with start(); note that start() is a coroutine (async def). If you need to maintain compatibility with lower Scrapy versions, when overriding start_requests() in a spider class, override start() as well; you can use super() to reuse the inherited start() implementation without copy-pasting. See the release notes of Scrapy 2.13 for details: https://docs.scrapy.org/en/2.13/news.html
+  self._check_deprecated_start_requests_use()
+
+2026-05-20 01:53:11 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:53:11 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-05-20 01:53:11 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:53:11 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:53:12 [scrapy-playwright] INFO: Launching browser chromium
+2026-05-20 01:53:12 [scrapy-playwright] INFO: Browser chromium launched
+2026-05-20 01:53:22 [amazon] INFO: [Playwright] Attempting to set delivery location to 'United States Minor Outlying Islands'...
+2026-05-20 01:53:42 [amazon] INFO: [Playwright] Country select JS result: set:UM
+2026-05-20 01:53:52 [amazon] INFO: [Playwright] Location button JS click result: clicked:GLUXConfirmClose
+2026-05-20 01:54:07 [amazon] INFO: [Playwright] Delivery Location updated to: United States Min...
+2026-05-20 01:54:11 [scrapy.extensions.logstats] INFO: Crawled 1 pages (at 1 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:54:12 [amazon] INFO: [Playwright] PAGE DIAG: dpUrlLis=0 twisterEl=False hasDimMap=True colorLis=0 sizeLis=0
+2026-05-20 01:54:17 [amazon] INFO: [Playwright] VARIANTS FOUND: 10
+2026-05-20 01:54:32 [amazon] INFO: 10 variation paoa geche
+2026-05-20 01:54:32 [amazon] INFO: Standard variation crawl activated: scheduling all variants individually.
+2026-05-20 01:54:37 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-05-20 01:54:37 [amazon] INFO: [GroupedExportPipeline] Raw crawled prices per size: {'80 Count (Pack Of 1)': ['$38.43', '$38.43', '$38.43', '$38.43', '$44.28', '$44.28', '$38.43', '$34.97', '$38.43'], '60 Count (Pack Of 1)': ['$26.79']}
+2026-05-20 01:54:37 [amazon] INFO: [GroupedExportPipeline] Computed mode price for size '80 Count (Pack Of 1)': $38.43 (from samples: ['$38.43', '$38.43', '$38.43', '$38.43', '$44.28', '$44.28', '$38.43', '$34.97', '$38.43'])
+2026-05-20 01:54:37 [amazon] INFO: [GroupedExportPipeline] Computed mode price for size '60 Count (Pack Of 1)': $26.79 (from samples: ['$26.79'])
+2026-05-20 01:54:37 [amazon] INFO: Successfully saved grouped JSON to output\products.json
+2026-05-20 01:54:37 [amazon] INFO: Successfully saved grouped CSV to output\products.csv
+2026-05-20 01:54:37 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 29587,
+ 'downloader/request_count': 11,
+ 'downloader/request_method_count/GET': 11,
+ 'downloader/response_bytes': 27200137,
+ 'downloader/response_count': 11,
+ 'downloader/response_status_count/200': 11,
+ 'elapsed_time_seconds': 85.709315,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 5, 19, 19, 54, 37, 585483, tzinfo=datetime.timezone.utc),
+ 'item_scraped_count': 10,
+ 'items_per_minute': 7.0588235294117645,
+ 'log_count/INFO': 21,
+ 'playwright/browser_count': 1,
+ 'playwright/context_count': 1,
+ 'playwright/context_count/max_concurrent': 1,
+ 'playwright/context_count/persistent/False': 1,
+ 'playwright/context_count/remote/False': 1,
+ 'playwright/page_count': 1,
+ 'playwright/page_count/max_concurrent': 1,
+ 'playwright/request_count': 620,
+ 'playwright/request_count/method/GET': 578,
+ 'playwright/request_count/method/HEAD': 2,
+ 'playwright/request_count/method/POST': 40,
+ 'playwright/request_count/navigation': 7,
+ 'playwright/request_count/resource_type/document': 7,
+ 'playwright/request_count/resource_type/fetch': 7,
+ 'playwright/request_count/resource_type/font': 23,
+ 'playwright/request_count/resource_type/image': 271,
+ 'playwright/request_count/resource_type/media': 12,
+ 'playwright/request_count/resource_type/ping': 27,
+ 'playwright/request_count/resource_type/script': 176,
+ 'playwright/request_count/resource_type/stylesheet': 70,
+ 'playwright/request_count/resource_type/xhr': 27,
+ 'playwright/response_count': 612,
+ 'playwright/response_count/method/GET': 572,
+ 'playwright/response_count/method/HEAD': 2,
+ 'playwright/response_count/method/POST': 38,
+ 'playwright/response_count/resource_type/document': 7,
+ 'playwright/response_count/resource_type/fetch': 7,
+ 'playwright/response_count/resource_type/font': 23,
+ 'playwright/response_count/resource_type/image': 265,
+ 'playwright/response_count/resource_type/media': 12,
+ 'playwright/response_count/resource_type/ping': 25,
+ 'playwright/response_count/resource_type/script': 176,
+ 'playwright/response_count/resource_type/stylesheet': 70,
+ 'playwright/response_count/resource_type/xhr': 27,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 7.764705882352941,
+ 'scheduler/dequeued': 11,
+ 'scheduler/dequeued/memory': 11,
+ 'scheduler/enqueued': 11,
+ 'scheduler/enqueued/memory': 11,
+ 'start_time': datetime.datetime(2026, 5, 19, 19, 53, 11, 876168, tzinfo=datetime.timezone.utc)}
+2026-05-20 01:54:37 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-05-20 01:54:37 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:54:37 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:54:37 [scrapy-playwright] INFO: Closing browser
+2026-05-20 01:56:24 [scrapy.utils.log] INFO: Scrapy 2.15.2 started (bot: scraper)
+2026-05-20 01:56:25 [scrapy.utils.log] INFO: Versions:
+{'lxml': '6.1.0',
+ 'libxml2': '2.11.9',
+ 'cssselect': '1.4.0',
+ 'parsel': '1.11.0',
+ 'w3lib': '2.4.1',
+ 'Twisted': '25.5.0',
+ 'Python': '3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 '
+           '64 bit (AMD64)]',
+ 'pyOpenSSL': '26.2.0 (OpenSSL 4.0.0 14 Apr 2026)',
+ 'cryptography': '48.0.0',
+ 'Platform': 'Windows-11-10.0.26200-SP0'}
+2026-05-20 01:56:25 [scrapy.addons] INFO: Enabled addons:
+[]
+2026-05-20 01:56:25 [scrapy.extensions.telnet] INFO: Telnet Password: 7e4eab1a783240e5
+2026-05-20 01:56:25 [scrapy.middleware] INFO: Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.telnet.TelnetConsole',
+ 'scrapy.extensions.logstats.LogStats']
+2026-05-20 01:56:25 [scrapy.crawler] INFO: Overridden settings:
+{'BOT_NAME': 'scraper',
+ 'CONCURRENT_REQUESTS_PER_DOMAIN': 16,
+ 'DOWNLOAD_DELAY': 0.1,
+ 'FEED_EXPORT_ENCODING': 'utf-8',
+ 'LOG_FILE': 'output\\spider_run_final.txt',
+ 'LOG_LEVEL': 'INFO',
+ 'NEWSPIDER_MODULE': 'scraper.spiders',
+ 'RETRY_HTTP_CODES': [500, 502, 503, 504, 403, 429, 408],
+ 'SPIDER_MODULES': ['scraper.spiders']}
+2026-05-20 01:56:25 [scrapy-playwright] INFO: Started loop on separate thread: <ProactorEventLoop running=True closed=False debug=False>
+2026-05-20 01:56:25 [scrapy.middleware] INFO: Enabled downloader middlewares:
+['scrapy.downloadermiddlewares.offsite.OffsiteMiddleware',
+ 'scrapy.downloadermiddlewares.httpauth.HttpAuthMiddleware',
+ 'scrapy.downloadermiddlewares.downloadtimeout.DownloadTimeoutMiddleware',
+ 'scrapy.downloadermiddlewares.defaultheaders.DefaultHeadersMiddleware',
+ 'scrapy.downloadermiddlewares.useragent.UserAgentMiddleware',
+ 'scrapy.downloadermiddlewares.retry.RetryMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.MetaRefreshMiddleware',
+ 'scrapy.downloadermiddlewares.httpcompression.HttpCompressionMiddleware',
+ 'scrapy.downloadermiddlewares.redirect.RedirectMiddleware',
+ 'scrapy.downloadermiddlewares.cookies.CookiesMiddleware',
+ 'scrapy.downloadermiddlewares.httpproxy.HttpProxyMiddleware',
+ 'scrapy.downloadermiddlewares.stats.DownloaderStats']
+2026-05-20 01:56:25 [scrapy.middleware] INFO: Enabled spider middlewares:
+['scrapy.spidermiddlewares.start.StartSpiderMiddleware',
+ 'scrapy.spidermiddlewares.httperror.HttpErrorMiddleware',
+ 'scrapy.spidermiddlewares.referer.RefererMiddleware',
+ 'scrapy.spidermiddlewares.urllength.UrlLengthMiddleware',
+ 'scrapy.spidermiddlewares.depth.DepthMiddleware']
+2026-05-20 01:56:25 [scrapy.middleware] INFO: Enabled item pipelines:
+['scraper.pipelines.GroupedExportPipeline']
+2026-05-20 01:56:25 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:43: ScrapyDeprecationWarning: GroupedExportPipeline.open_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.open_spider)
+
+2026-05-20 01:56:25 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:46: ScrapyDeprecationWarning: GroupedExportPipeline.close_spider() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.close_spider)
+
+2026-05-20 01:56:25 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\pipelines\__init__.py:49: ScrapyDeprecationWarning: GroupedExportPipeline.process_item() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+  self._check_mw_method_spider_arg(pipe.process_item)
+
+2026-05-20 01:56:25 [scrapy.core.engine] INFO: Spider opened
+2026-05-20 01:56:25 [py.warnings] WARNING: C:\Users\User\Desktop\project file\scrapy\.venv\Lib\site-packages\scrapy\core\spidermw.py:454: ScrapyDeprecationWarning: scraper.spiders.amazon_spider.AmazonSpider defines the deprecated start_requests() method. start_requests() has been deprecated in favor of a new method, start(), to support asynchronous code execution. start_requests() will stop being called in a future version of Scrapy. If you use Scrapy 2.13 or higher only, replace start_requests() with start(); note that start() is a coroutine (async def). If you need to maintain compatibility with lower Scrapy versions, when overriding start_requests() in a spider class, override start() as well; you can use super() to reuse the inherited start() implementation without copy-pasting. See the release notes of Scrapy 2.13 for details: https://docs.scrapy.org/en/2.13/news.html
+  self._check_deprecated_start_requests_use()
+
+2026-05-20 01:56:25 [scrapy.extensions.logstats] INFO: Crawled 0 pages (at 0 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:56:25 [scrapy.extensions.telnet] INFO: Telnet console listening on 127.0.0.1:6023
+2026-05-20 01:56:25 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:56:25 [scrapy-playwright] INFO: Starting download handler
+2026-05-20 01:56:25 [scrapy-playwright] INFO: Launching browser chromium
+2026-05-20 01:56:26 [scrapy-playwright] INFO: Browser chromium launched
+2026-05-20 01:56:32 [amazon] INFO: [Playwright] Attempting to set delivery location to 'United States Minor Outlying Islands'...
+2026-05-20 01:56:50 [amazon] INFO: [Playwright] Country select JS result: set:UM
+2026-05-20 01:57:00 [amazon] INFO: [Playwright] Location button JS click result: clicked:GLUXConfirmClose
+2026-05-20 01:57:15 [amazon] INFO: [Playwright] Delivery Location updated to: United States Min...
+2026-05-20 01:57:25 [amazon] INFO: [Playwright] PAGE DIAG: dpUrlLis=0 twisterEl=False hasDimMap=True colorLis=0 sizeLis=0
+2026-05-20 01:57:25 [scrapy.extensions.logstats] INFO: Crawled 1 pages (at 1 pages/min), scraped 0 items (at 0 items/min)
+2026-05-20 01:57:25 [amazon] INFO: [Playwright] VARIANTS FOUND: 10
+2026-05-20 01:57:35 [amazon] INFO: [Playwright] PRICE_AREA_DEBUG: #corePriceDisplay_desktop_feature_div | $40.45 $40 . 45  $0.51 per count ( $0.51 $0.51 / count)
+2026-05-20 01:57:46 [amazon] INFO: 10 variation paoa geche
+2026-05-20 01:57:46 [amazon] INFO: Standard variation crawl activated: scheduling all variants individually.
+2026-05-20 01:57:51 [scrapy.core.engine] INFO: Closing spider (finished)
+2026-05-20 01:57:51 [amazon] INFO: [GroupedExportPipeline] Raw crawled prices per size: {'80 Count (Pack Of 1)': ['$38.43', '$44.28', '$38.43', '$38.43', '$44.28', '$38.43', '$38.43', '$34.97', '$38.43'], '60 Count (Pack Of 1)': ['$26.79']}
+2026-05-20 01:57:51 [amazon] INFO: [GroupedExportPipeline] Computed mode price for size '80 Count (Pack Of 1)': $38.43 (from samples: ['$38.43', '$44.28', '$38.43', '$38.43', '$44.28', '$38.43', '$38.43', '$34.97', '$38.43'])
+2026-05-20 01:57:51 [amazon] INFO: [GroupedExportPipeline] Computed mode price for size '60 Count (Pack Of 1)': $26.79 (from samples: ['$26.79'])
+2026-05-20 01:57:51 [amazon] INFO: Successfully saved grouped JSON to output\products.json
+2026-05-20 01:57:51 [amazon] INFO: Successfully saved grouped CSV to output\products.csv
+2026-05-20 01:57:51 [scrapy.statscollectors] INFO: Dumping Scrapy stats:
+{'downloader/request_bytes': 31077,
+ 'downloader/request_count': 11,
+ 'downloader/request_method_count/GET': 11,
+ 'downloader/response_bytes': 27282100,
+ 'downloader/response_count': 11,
+ 'downloader/response_status_count/200': 11,
+ 'elapsed_time_seconds': 85.739466,
+ 'finish_reason': 'finished',
+ 'finish_time': datetime.datetime(2026, 5, 19, 19, 57, 51, 242913, tzinfo=datetime.timezone.utc),
+ 'item_scraped_count': 10,
+ 'items_per_minute': 7.0588235294117645,
+ 'log_count/INFO': 22,
+ 'playwright/browser_count': 1,
+ 'playwright/context_count': 1,
+ 'playwright/context_count/max_concurrent': 1,
+ 'playwright/context_count/persistent/False': 1,
+ 'playwright/context_count/remote/False': 1,
+ 'playwright/page_count': 1,
+ 'playwright/page_count/max_concurrent': 1,
+ 'playwright/request_count': 627,
+ 'playwright/request_count/method/GET': 583,
+ 'playwright/request_count/method/HEAD': 2,
+ 'playwright/request_count/method/POST': 42,
+ 'playwright/request_count/navigation': 7,
+ 'playwright/request_count/resource_type/document': 7,
+ 'playwright/request_count/resource_type/fetch': 9,
+ 'playwright/request_count/resource_type/font': 23,
+ 'playwright/request_count/resource_type/image': 276,
+ 'playwright/request_count/resource_type/media': 11,
+ 'playwright/request_count/resource_type/ping': 31,
+ 'playwright/request_count/resource_type/script': 175,
+ 'playwright/request_count/resource_type/stylesheet': 70,
+ 'playwright/request_count/resource_type/xhr': 25,
+ 'playwright/response_count': 617,
+ 'playwright/response_count/method/GET': 576,
+ 'playwright/response_count/method/HEAD': 2,
+ 'playwright/response_count/method/POST': 39,
+ 'playwright/response_count/resource_type/document': 7,
+ 'playwright/response_count/resource_type/fetch': 9,
+ 'playwright/response_count/resource_type/font': 23,
+ 'playwright/response_count/resource_type/image': 269,
+ 'playwright/response_count/resource_type/media': 11,
+ 'playwright/response_count/resource_type/ping': 28,
+ 'playwright/response_count/resource_type/script': 175,
+ 'playwright/response_count/resource_type/stylesheet': 70,
+ 'playwright/response_count/resource_type/xhr': 25,
+ 'request_depth_max': 1,
+ 'response_received_count': 11,
+ 'responses_per_minute': 7.764705882352941,
+ 'scheduler/dequeued': 11,
+ 'scheduler/dequeued/memory': 11,
+ 'scheduler/enqueued': 11,
+ 'scheduler/enqueued/memory': 11,
+ 'start_time': datetime.datetime(2026, 5, 19, 19, 56, 25, 503447, tzinfo=datetime.timezone.utc)}
+2026-05-20 01:57:51 [scrapy.core.engine] INFO: Spider closed (finished)
+2026-05-20 01:57:51 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:57:51 [scrapy-playwright] INFO: Closing download handler
+2026-05-20 01:57:51 [scrapy-playwright] INFO: Closing browser

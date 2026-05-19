@@ -1,0 +1,106 @@
+{
+    "80 Count (Pack Of 1)": {
+        "variations": [
+            {
+                "color": "Classic Roast",
+                "price": "$38.43",
+                "price_per_unit": "",
+                "variant_asin": "B07BF299N3",
+                "url": "https://www.amazon.com/dp/B07BF299N3",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/41uEcHMUrbL.jpg"
+            },
+            {
+                "color": "Organic Fair Trade Sumatra, Dark Roast",
+                "price": "$44.28",
+                "price_per_unit": "",
+                "variant_asin": "B07BF28RF4",
+                "url": "https://www.amazon.com/dp/B07BF28RF4",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/41qdv3HA49L.jpg"
+            },
+            {
+                "color": "Just Bright, Light Roast",
+                "price": "$38.43",
+                "price_per_unit": "",
+                "variant_asin": "B07BF2YJ1C",
+                "url": "https://www.amazon.com/dp/B07BF2YJ1C",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/413DogPpKIL.jpg"
+            },
+            {
+                "color": "Colombia, Medium Roast",
+                "price": "$38.43",
+                "price_per_unit": "",
+                "variant_asin": "B07BF2YJ1F",
+                "url": "https://www.amazon.com/dp/B07BF2YJ1F",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/41fFqvEoXSL.jpg"
+            },
+            {
+                "color": "Organic Fair Trade Peru, Medium Roast",
+                "price": "$44.28",
+                "price_per_unit": "",
+                "variant_asin": "B07BF28S8D",
+                "url": "https://www.amazon.com/dp/B07BF28S8D",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/41vQgEZbcpL.jpg"
+            },
+            {
+                "color": "Hazelnut, Medium Roast",
+                "price": "$38.43",
+                "price_per_unit": "",
+                "variant_asin": "B07BF2VHPS",
+                "url": "https://www.amazon.com/dp/B07BF2VHPS",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/41WeSXAQVhL.jpg"
+            },
+            {
+                "color": "French Vanilla, Medium Roast",
+                "price": "$38.43",
+                "price_per_unit": "",
+                "variant_asin": "B07BF1HHTQ",
+                "url": "https://www.amazon.com/dp/B07BF1HHTQ",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/41Skf8cCLaL.jpg"
+            },
+            {
+                "color": "Donut Cafe, Medium Roast",
+                "price": "$34.97",
+                "price_per_unit": "",
+                "variant_asin": "B07BF3C3DB",
+                "url": "https://www.amazon.com/dp/B07BF3C3DB",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/41enA3z978L.jpg"
+            },
+            {
+                "color": "Decaf Colombia, Medium Roast",
+                "price": "$38.43",
+                "price_per_unit": "",
+                "variant_asin": "B07BF3GFRD",
+                "url": "https://www.amazon.com/dp/B07BF3GFRD",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/41qZHobuP9L.jpg"
+            }
+        ],
+        "images": [
+            "https://m.media-amazon.com/images/I/81pDQy8UefL._SX679_.jpg"
+        ]
+    },
+    "60 Count (Pack Of 1)": {
+        "variations": [
+            {
+                "color": "Donut Cafe/The Bold/Just Bright, Light/Medium/Dark Roast",
+                "price": "$26.79",
+                "price_per_unit": "",
+                "variant_asin": "B07BF1HCFP",
+                "url": "https://www.amazon.com/dp/B07BF1HCFP",
+                "availability": "In Stock",
+                "color image ": "https://m.media-amazon.com/images/I/51SLzaIPvOL.jpg"
+            }
+        ],
+        "images": [
+            "https://m.media-amazon.com/images/I/81pDQy8UefL._SX679_.jpg"
+        ]
+    }
+}

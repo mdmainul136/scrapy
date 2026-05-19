@@ -9,9 +9,6 @@ __pycache__/
 venv/
 env/
 
-# Scrapy output folder
-scraper/output/
-
 # AI agent scratch
 .gemini/
 
