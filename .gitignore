@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Scrapy output folder
+scraper/output/
+
+# AI agent scratch
+.gemini/
+
+# Logs
+*.log
+
+# Debug HTML files
+*.html
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

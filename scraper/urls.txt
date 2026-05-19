@@ -1,0 +1,3 @@
+# Add Amazon URLs to monitor, one per line
+https://www.amazon.com/dp/B0B5MGBDHZ?th=1
+https://www.amazon.com/dp/B0C7WQ9MVD?th=1
